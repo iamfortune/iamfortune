@@ -2,7 +2,7 @@
 
 **I write the docs, build the demo, and test the code inside both.**
 
-I'm a Developer Experience Engineer. I make it easier for developers, and the coding agents working with them, to go from reading the docs to shipping working code. I've done this at Couchbase, Platformatic, Moody's and Storyblok. I'm based in the UK.
+I'm a Software Engineer and Senior Technical Writer with over 5 years professional expertise in Software Development & Developer Education. I make it easier for developers, and the coding agents working with them, to go from reading the docs to shipping working code. I've done this at Couchbase, Platformatic, Moody's and Storyblok. I'm based in the UK.
 
 ### Now
 Building an open-source **broken code sample checker** in Python. It runs the code samples in public docs and reports the ones that no longer work.
