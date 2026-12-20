@@ -1,40 +1,23 @@
-<div align="center" id="badges">
-  <a href="https://www.linkedin.com/in/fortune-ikechi">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://twitter.com/Codedog_">
-    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
-  </a>
-</div>
+# Hi, I'm Fortune 👋
 
-<div align="center">
-    <img src="https://komarev.com/ghpvc/?username=iamfortune&style=flat-square&color=blue" alt="profile views"/>
-</div>
+**I write the docs, build the demo, and test the code inside both.**
 
-<h3 align="center"> Hi there! 👋, <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>  I'm Fortune Ikechi! </h3>
+I'm a Developer Experience Engineer. I make it easier for developers, and the coding agents working with them, to go from reading the docs to shipping working code. I've done this at Couchbase, Platformatic, Moody's and Storyblok. I'm based in the UK.
 
-## About Me 
+### Now
+Building an open-source **broken code sample checker** in Python. It runs the code samples in public docs and reports the ones that no longer work.
 
-I'm working towards improving myself by growing, learning, and becoming a better me. I love to [write](https://www.fortuneikechi.com/blog), code, and [teach/speak](https://www.fortuneikechi.com/talk).
+### Selected work
+- **Code sample checking agent at Couchbase.** An AI pipeline that runs every code sample in the docs and flags outdated pages. It checked 1,200 samples, led to more than 1,000 fixes, and now blocks docs changes in CI until the samples pass.
+- **Platformatic Watt.** Docs, demos and tooling with the team behind Watt, the Node.js application server, across Fastify, Kubernetes, Go and Python.
+- **Docs.** Couchbase Lite for JavaScript and React Native, Sync Gateway, Capella App Services, and the Platformatic docs.
+- **Writing and talks.** Articles for LogRocket and Platformatic, and talks and panels at Node Congress.
 
+### What I work with
+TypeScript · Node.js · Fastify · Python · Go · Kubernetes · GitHub Actions · LLM APIs · React · Next.js
 
-I am currently a Senior Technical Writer at [Somewhere](https://google.com/).
+### Ask me about
+Docs as tests, developer onboarding, how coding agents read docs, and historical architecture.
 
-- 😄 Pronouns: He/Him
-- 💬 Ask me about Technical Writing, Developer Advocacy, and Historical Architecture 😉
-
-## SKILLS
-
-Technical Skills include
-JavaScript
-TypeScript
-Reactjs. Nextjs
-Node.js, MongoDB, Express, Go and more
-
-Next On My List to Learn include
-Cloud Native Technologies 
-
-Find me on the web
-email: ikechifortune@gmail.com
-
-This readme was inspired by Shedrack Akintayo.
+### Find me
+[https://fortuneikechi.me](fortuneikechi.me) · [https://www.linkedin.com/in/fortune-ikechi](Linkedin)
