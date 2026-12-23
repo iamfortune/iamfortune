@@ -1,6 +1,6 @@
 # Hi, I'm Fortune 👋
 
-**I write the docs, build the demo, and test the code inside both.**
+I write code and docs for developers and agents, and I build the tools that stop those docs from breaking.
 
 I'm a Software Engineer and Senior Technical Writer with over 5 years professional expertise in Software Development & Developer Education. I make it easier for developers, and the coding agents working with them, to go from reading the docs to shipping working code. I've done this at Couchbase, Platformatic, Moody's and Storyblok. I'm based in the UK.
 
